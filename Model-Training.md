@@ -49,8 +49,284 @@ The following metrics were introduced to later on compare the performance of the
 | **macro avg**    | Unweighted average across all classes.<br>Each class contributes equally (good for comparing classes).                           |
 | **weighted avg** | Weighted average, where each class's contribution is proportional to its support.<br>More realistic when classes are imbalanced. |
 #### Random Forest
-# TODO
+
+<img src="https://raw.githubusercontent.com/TP25-Phage-Infection-Classifiers/vivid-virions/main/.media/randomForest.png" alt="XGBoost" width="250" />
+
+Random Forest is a machine learning algorithm that builds multiple decision trees using random subsets of the data and features. Each tree makes its own prediction, and for classification tasks, the final output is determined by majority voting across all trees; for regression, it is the average of the trees’ predictions. This ensemble approach reduces errors and overfitting by combining diverse models, leading to more accurate and reliable results. Random Forest also provides measures of feature importance and works well with large, complex datasets
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Split</th>
+      <th>Model</th>
+      <th>Accuracy</th>
+      <th>Precision</th>
+      <th>Recall</th>
+      <th>F1</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>0</td>
+      <td>RandomForest</td>
+      <td>0.351852</td>
+      <td>0.123800</td>
+      <td>0.351852</td>
+      <td>0.183156</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>1</td>
+      <td>RandomForest</td>
+      <td>0.337553</td>
+      <td>0.430292</td>
+      <td>0.337553</td>
+      <td>0.278765</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>2</td>
+      <td>RandomForest</td>
+      <td>0.336806</td>
+      <td>0.561161</td>
+      <td>0.336806</td>
+      <td>0.306308</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>3</td>
+      <td>RandomForest</td>
+      <td>0.316667</td>
+      <td>0.116667</td>
+      <td>0.316667</td>
+      <td>0.170513</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>4</td>
+      <td>RandomForest</td>
+      <td>0.403471</td>
+      <td>0.556455</td>
+      <td>0.403471</td>
+      <td>0.396326</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>5</td>
+      <td>RandomForest</td>
+      <td>0.574074</td>
+      <td>0.749427</td>
+      <td>0.574074</td>
+      <td>0.456410</td>
+    </tr>
+    <tr>
+      <th>6</th>
+      <td>6</td>
+      <td>RandomForest</td>
+      <td>0.683983</td>
+      <td>0.683259</td>
+      <td>0.683983</td>
+      <td>0.682773</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+In conclusion, the Random Forest model performed best on the stratified split. For the classification on this split, the model relies primarily on the following features:
+
+<img src="https://raw.githubusercontent.com/TP25-Phage-Infection-Classifiers/vivid-virions/main/.media/RF_feature_importances.png" alt="XGBoost" width="400" />
+
 #### MLP
-# TODO
+
+<img src="https://raw.githubusercontent.com/TP25-Phage-Infection-Classifiers/vivid-virions/main/.media/mlp.png" alt="XGBoost" width="250" />
+
+MLP is a type of artificial neural network composed of multiple layers of interconnected neurons: an input layer, one or more hidden layers, and an output layer. Each neuron receives weighted inputs, applies a nonlinear activation function, and passes its output forward. The network learns by adjusting weights through backpropagation to minimize prediction errors. MLPs excel at modeling complex, nonlinear relationships and are widely used for classification and regression tasks by learning hierarchical feature representations.
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Split</th>
+      <th>Model</th>
+      <th>Accuracy</th>
+      <th>Precision</th>
+      <th>Recall</th>
+      <th>F1</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>0</td>
+      <td>mlp</td>
+      <td>0.388889</td>
+      <td>0.518258</td>
+      <td>0.388889</td>
+      <td>0.402792</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>1</td>
+      <td>mlp</td>
+      <td>0.320675</td>
+      <td>0.358351</td>
+      <td>0.320675</td>
+      <td>0.283051</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>2</td>
+      <td>mlp</td>
+      <td>0.434028</td>
+      <td>0.573730</td>
+      <td>0.434028</td>
+      <td>0.446296</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>3</td>
+      <td>mlp</td>
+      <td>0.433333</td>
+      <td>0.549116</td>
+      <td>0.433333</td>
+      <td>0.421262</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>4</td>
+      <td>mlp</td>
+      <td>0.381779</td>
+      <td>0.552926</td>
+      <td>0.381779</td>
+      <td>0.365399</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>5</td>
+      <td>mlp</td>
+      <td>0.444444</td>
+      <td>0.590494</td>
+      <td>0.444444</td>
+      <td>0.461137</td>
+    </tr>
+    <tr>
+      <th>6</th>
+      <td>6</td>
+      <td>mlp</td>
+      <td>0.874459</td>
+      <td>0.874418</td>
+      <td>0.874459</td>
+      <td>0.874416</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+In conclusion, the MLP model performed best on the stratified split. For the classification on this split, the model relies primarily on the following features:
+
+<img src="https://raw.githubusercontent.com/TP25-Phage-Infection-Classifiers/vivid-virions/main/.media/MLP_feature_importances.png" alt="XGBoost" width="400" />
+
 #### XGBoost
-# TODO
+
+<img src="https://raw.githubusercontent.com/TP25-Phage-Infection-Classifiers/vivid-virions/main/.media/xgboost.png" alt="XGBoost" width="250" />
+
+XGBoost (Extreme Gradient Boosting) is an efficient and scalable implementation of gradient boosted decision trees. It builds an ensemble of decision trees sequentially, where each new tree is trained to correct errors of the prior trees by optimizing a loss function through gradient descent. XGBoost incorporates regularization to prevent overfitting, handles missing data well, and supports parallel processing. It is highly effective in tabular data tasks and known for its accuracy, speed, and flexibility in classification and regression problems.
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Split</th>
+      <th>Model</th>
+      <th>Accuracy</th>
+      <th>Precision</th>
+      <th>Recall</th>
+      <th>F1</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>0</td>
+      <td>xgboost</td>
+      <td>0.444444</td>
+      <td>0.672222</td>
+      <td>0.444444</td>
+      <td>0.439153</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>1</td>
+      <td>xgboost</td>
+      <td>0.333333</td>
+      <td>0.359253</td>
+      <td>0.333333</td>
+      <td>0.276570</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>2</td>
+      <td>xgboost</td>
+      <td>0.333333</td>
+      <td>0.617491</td>
+      <td>0.333333</td>
+      <td>0.319100</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>3</td>
+      <td>xgboost</td>
+      <td>0.350000</td>
+      <td>0.161696</td>
+      <td>0.350000</td>
+      <td>0.202821</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>4</td>
+      <td>xgboost</td>
+      <td>0.429501</td>
+      <td>0.573175</td>
+      <td>0.429501</td>
+      <td>0.408172</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>5</td>
+      <td>xgboost</td>
+      <td>0.574074</td>
+      <td>0.570722</td>
+      <td>0.574074</td>
+      <td>0.532597</td>
+    </tr>
+    <tr>
+      <th>6</th>
+      <td>6</td>
+      <td>xgboost</td>
+      <td>0.705628</td>
+      <td>0.704533</td>
+      <td>0.705628</td>
+      <td>0.704156</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+In conclusion, the XGBoost model performed best on the stratified split. For the classification on this split, the model relies primarily on the following features:
+
+<img src="https://raw.githubusercontent.com/TP25-Phage-Infection-Classifiers/vivid-virions/main/.media/xgboost_feature_importances.png" alt="XGBoost" width="400" />
+
+#### Model comparison
+
+All models were trained on both the 80/20 stratified split and the logo splits. All performed best on the 80/20 stratified split, and even adjusting the split ratio (e.g., 70/30) did not further improve the result: 
+
+<img src="https://github.com/TP25-Phage-Infection-Classifiers/vivid-virions/blob/main/.media/confusion_matrices_stratified.png" alt="XGBoost" width="800" />
+
+MLP achieved the best performance across all metrics:
+
+<img src="https://github.com/TP25-Phage-Infection-Classifiers/vivid-virions/blob/main/.media/radar.png" alt="XGBoost" width="400" />
+
+
+
