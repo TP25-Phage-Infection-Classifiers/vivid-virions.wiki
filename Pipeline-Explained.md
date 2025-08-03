@@ -54,7 +54,7 @@ python -m src.phage_classification_pipeline \
   --split-logo \
   --train-all \
   --report
-
+```
 
 flowchart TD
     A[Start] --> B[Input folder<br/>data/pipeline_data_set]
