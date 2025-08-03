@@ -22,7 +22,7 @@ For each gene the DNA- and protein-sequence were extracted in order to use them 
 ### DNA based features 
 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/b13f500b-ff25-4f14-bc7e-5c5712657dca" />
 
-- **CG-count**: Despite being a simple metric, GC presents a huge variation across genomes (ranging from approximately 20% to 70% ). GC content is reasonably constant within a given genome, and was already found to be correlated with several universal factors of microbial lifestyles such as temperature, niche complexity and aerobiosis [Genomic Signature](https://www.sciencedirect.com/topics/biochemistry-genetics-and-molecular-biology/genomic-signature).
+- **CG-count**: Despite being a simple metric, GC presents a huge variation across genomes (ranging from approximately 20% to 70% ). GC content is reasonably constant within a given genome, and was already found to be correlated with several universal factors of microbial lifestyles such as temperature, niche complexity and aerobiosis
 - **sequence-length**
 - **K-Mer-frequency**: k3 -> codon composition
 - **nucleotide composition** (Base percentages and purin/pyrimidin percentages)
