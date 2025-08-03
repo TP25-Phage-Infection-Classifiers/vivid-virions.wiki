@@ -15,7 +15,6 @@ After the classification process, a genome map with class positions was created 
 |------------------------------------------------------------------------------------------|
 | <img src="https://raw.githubusercontent.com/TP25-Phage-Infection-Classifiers/vivid-virions/main/data/genomecharts/yang_Acinetobacter_phage_Abp1_genechart.png" width="300"/> |                                                                                          
 
-
 ### Selection of sequence types (protein/DNA)
 For each gene the DNA- and protein-sequence were extracted in order to use them for feature engineering.
 # TODO kurze Zsmfassung von "Auswahl der Sequenztypen"?
