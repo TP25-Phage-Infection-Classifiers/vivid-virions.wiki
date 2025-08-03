@@ -1,3 +1,5 @@
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/a7cf5ac9-1aa7-4d5f-8af3-32f97a2ab9c1" />
+
 In order to classify all genes into stage of infection of their respective occurence ("early", "middle", "late") and thus use them as training data for machine learning of this classification, several steps were necessary, namely the [handling of outliers](#handling-of-outliers), [normalization](#normalization), and the actual [classification](#classification-scheme) into the three classes.
 
 ### Processing of transcriptome data
@@ -14,7 +16,7 @@ For the project data sets from various phage infections were used:
 | Yang_raw.tsv            | Acinetobacter_Abp1.gff3 | Acinetobacter_Abp1.fasta | NC_021316.1  | GSE117396 | -                        |
 
 
-#### Handling of ‘outliers’
+#### Handling of ‘outliers’ :x:
 The first step was to examine the count tables (gene x time points) for completeness and outliers to be able to conduct the model training with data of high quality.
 | Outlier Criterion                                       | Definition / Description                                                                                                                                | Detection                          |
 |--------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------|
@@ -39,22 +41,17 @@ By this the following ouliers were detected, marked and removed from the data se
 #### Normalization
 Next, the count tables were normalized so that the differences in gene expression in the different data sets are comparable. For this the TPM normalization method was applied ("Transcripts Per Million").
 Before-and-after visualization:
-| Brandao                         | Finstrlova, Newman               |
-|--------------------------------|---------------------------------|
-| ![Brandao](https://github.com/TP25-Phage-Infection-Classifiers/vivid-virions/blob/main/.media/PCA_normalization_Brandao.png) | ![Finstrlova](https://github.com/TP25-Phage-Infection-Classifiers/vivid-virions/blob/main/.media/PCA_normalization_Finstrlova.png) |
+| Brandao                                                                                  | Finstrlova, Newman                                                                     | Guegler (T4)                                                                           |
+|------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
+| <img src="https://raw.githubusercontent.com/TP25-Phage-Infection-Classifiers/vivid-virions/main/.media/PCA_normalization_Brandao.png" width="400" alt="Brandao"/> | <img src="https://raw.githubusercontent.com/TP25-Phage-Infection-Classifiers/vivid-virions/main/.media/PCA_normalization_Finstrlova.png" width="400" alt="Finstrlova"/> | <img src="https://raw.githubusercontent.com/TP25-Phage-Infection-Classifiers/vivid-virions/main/.media/PCA_normalization_GueglerT4.png" width="400" alt="Guegler T4"/> |
 
-| Guegler (T4)                   | Guegler (T7)                   |
-|--------------------------------|--------------------------------|
-| ![Guegler T4](https://github.com/TP25-Phage-Infection-Classifiers/vivid-virions/blob/main/.media/PCA_normalization_GueglerT4.png) | ![Guegler T7](https://github.com/TP25-Phage-Infection-Classifiers/vivid-virions/blob/main/.media/PCA_normalization_GueglerT7.png) |
+| Guegler (T7)                                                                            | Yang                                                                                 | Lood                                                                                  |
+|------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
+| <img src="https://raw.githubusercontent.com/TP25-Phage-Infection-Classifiers/vivid-virions/main/.media/PCA_normalization_GueglerT7.png" width="400" alt="Guegler T7"/> | <img src="https://raw.githubusercontent.com/TP25-Phage-Infection-Classifiers/vivid-virions/main/.media/PCA_normalization_Yang.png" width="400" alt="Yang"/> | <img src="https://raw.githubusercontent.com/TP25-Phage-Infection-Classifiers/vivid-virions/main/.media/PCA_normalization_Lood.png" width="400" alt="Lood"/> |
 
-| Yang                           | Lood                           |
-|--------------------------------|--------------------------------|
-| ![Yang](https://github.com/TP25-Phage-Infection-Classifiers/vivid-virions/blob/main/.media/PCA_normalization_Yang.png) | ![Lood](https://github.com/TP25-Phage-Infection-Classifiers/vivid-virions/blob/main/.media/PCA_normalization_Lood.png) |
-
-| Sprenger                       |
-|-------------------------------|
-|<img src="https://raw.githubusercontent.com/TP25-Phage-Infection-Classifiers/vivid-virions/main/.media/PCA_normalization_Sprenger.png" width="400"/>
-|                             
+| Sprenger                                                                               |
+|----------------------------------------------------------------------------------------|
+| <p align="center"><img src="https://raw.githubusercontent.com/TP25-Phage-Infection-Classifiers/vivid-virions/main/.media/PCA_normalization_Sprenger.png" width="400" alt="Sprenger"/></p> |
 
 #### Classification scheme
 The filtered, normalized data were then classified so that each gene can be assigned a unique label.
