@@ -1,4 +1,3 @@
-## Classification process
 In order to classify all genes into stage of infection of their respective occurence ("early", "middle", "late") and thus use them as training data for machine learning of this classification, several steps were necessary, namely the [handling of outliers](#handling-of-outliers), [normalization](#normalization), and the actual [classification](#classification-scheme) into the three classes.
 
 ### Processing of transcriptome data
