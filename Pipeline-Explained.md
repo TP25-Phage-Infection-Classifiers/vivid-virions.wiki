@@ -28,16 +28,16 @@ It supports **automatic classification**, **feature extraction**, **multiple tra
    - Optional structure features (DSSP)  
    - Merges features → `pipeline_results/feature_tables/`
 
-6. **Data Splits** *(optional)*  
+6. **Data Splits**  
    - **LOGO** → `pipeline_results/splits_logo/`  
    - **Stratified 80/20** → `pipeline_results/splits_stratified/`
 
-7. **Model Training** *(optional)*  
+7. **Model Training**   
    - MLP, RandomForest, XGBoost  
    - Trains on both split types  
    - Saves models in `pipeline_results/models/<mlp|RandomForest|xgboost>/`
 
-8. **Comparison & Report** *(optional)*  
+8. **Comparison & Report**   
    - Aggregates metrics across splits  
    - Saves plots + `report.md` in `pipeline_results/report/`
 
@@ -55,5 +55,7 @@ python -m src.phage_classification_pipeline \
   --train-all \
   --report
 ```
+
+
 
 
