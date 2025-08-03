@@ -1,3 +1,5 @@
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/6e65c235-d2da-4991-ad5b-70ac245e79de" />
+
 Findings from existing studies were taken into account in order for the feature engineering to be build on already proven biological characteristics. To implement these features, [genome charts](#genomic-localization-of-the-classes) were first created and [DNA and protein sequences](#selection-of-sequence-types-proteindna) extracted. From this various [DNA-based](#dna-based-features) and [protein-based](#protein-based-features) features were generated.
 
 ### Genomic localization of the classes
