@@ -61,7 +61,8 @@ The filtered, normalized data were then classified so that each gene can be assi
 As in the studies from which the data sets were taken, the genes were classified according to the time of their maximum expression. To determine the time intervals for early, middle, and late, both the original studies and the graphical visualization of gene expression over time were analyzed for each data set. Each GeneID was thus assigned a unique class label.
 In accordance with the classification procedure used in the respective studies, the time point of maximum expression count is used to assign a gene to the early/middle/late infection phase.
 
-# TODO anderes Farbschema für Genexpression über Zeit wegen rot-grün Schwäche, dann hier die entsprechenden Graphiken einfügen  
+# TODO anderes Farbschema für Genexpression über Zeit wegen rot-grün Schwäche, dann hier die entsprechenden Graphiken einfügen 
+<img src="https://github.com/TP25-Phage-Infection-Classifiers/vivid-virions/blob/main/.media/Brandao_MCCM_GeneExpression.png?raw=true" width="400"/>
 # TODO dasselbe für combined class count over all datasets, evtl. auch Balkendiagramme der Klassenverteilung für alle einzelnen Datensätze
 As can be seen from the graph, the class distribution of the Sprenger data set is very uneven (all genes are classified into the late class), which is due to the large time intervals between the individual samples. For this reason, the Sprenger data set is not taken into account for the training of the models.
 
