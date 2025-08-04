@@ -1,4 +1,6 @@
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/6e65c235-d2da-4991-ad5b-70ac245e79de" />
+<br>
+<sub>Source: flaticon.com</sub>
 
 Findings from existing studies were taken into account in order for the feature engineering to be build on already proven biological characteristics. To implement these features, [genome charts](#genomic-localization-of-the-classes) were first created and [DNA and protein sequences](#selection-of-sequence-types-proteindna) extracted. From this various [DNA-based](#dna-based-features) and [protein-based](#protein-based-features) features were generated.
 
@@ -23,6 +25,8 @@ For each gene the DNA- and protein-sequence were extracted in order to use them 
 
 ### DNA based features 
 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/b13f500b-ff25-4f14-bc7e-5c5712657dca" />
+<br>
+<sub>Source: flaticon.com</sub>
 
 - **CG-count**: Despite being a simple metric, GC presents a huge variation across genomes (ranging from approximately 20% to 70% ). GC content is reasonably constant within a given genome, and was already found to be correlated with several universal factors of microbial lifestyles such as temperature, niche complexity and aerobiosis
 - **sequence-length**
@@ -47,5 +51,6 @@ For each gene the DNA- and protein-sequence were extracted in order to use them 
 
 ### Protein-based features 
 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/779adfc4-60e4-4c63-bcb8-779da77e3c91" />
-
+<br>
+<sub>Source: flaticon.com</sub>
 # TODO
