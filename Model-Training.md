@@ -4,7 +4,14 @@ Using these splits, we trained three distinct machine learning models on the tra
 
 ### Traings-/Testsplits
 #### Stratified 80/20
-# TODO
+<img width="150" height="70" alt="image" src="https://github.com/TP25-Phage-Infection-Classifiers/vivid-virions/blob/main/.media/80%3A20.png" />
+
+To establish a baseline for model performance, we performed an initial stratified 80/20 split of the data using `train_test_split` from `sklearn.model_selection`. In this approach, 80% of the data is used for training and 20% for testing, while preserving the relative distribution of the target classes (“early”, “middle”, “late”) in both subsets.
+  
+This stratification ensures that each class is proportionally represented in both the training and test sets, which is beneficial for imbalanced datasets. Among the two different splitting strategies evaluated, the stratified 80/20 split consistently yielded the best results during model development.
+  
+_Note_: Unlike the leave-one-group-out strategy, this approach takes the class labels ("early", "middle", "late") into account when splitting the data. As a result, similar samples from the same class can end up in both the training and test sets, which may lead to slightly overestimated performance because the model is tested on data that is not entirely independent from what it was trained on.
+
 #### Leave-one-group-out
 <img width="124" height="106" alt="image" src="https://github.com/user-attachments/assets/240f2f32-8c16-46e6-ba6f-5e56219e241d" />
 
