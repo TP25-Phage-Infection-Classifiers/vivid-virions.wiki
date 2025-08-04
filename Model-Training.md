@@ -342,7 +342,9 @@ All models were trained on both the 80/20 stratified split and the logo splits. 
 
 MLP achieved the best performance across all metrics:
 
-<img src="https://github.com/TP25-Phage-Infection-Classifiers/vivid-virions/blob/main/.media/radar.png" alt="XGBoost" width="400" />
+<img src="https://github.com/TP25-Phage-Infection-Classifiers/vivid-virions/blob/main/.media/radar.png" alt="XGBoost" width="400"/>
+<br>
+<img src="https://github.com/TP25-Phage-Infection-Classifiers/vivid-virions/blob/main/.media/radar_stratified.png" alt="XGBoost" width="350"/>
 
 
 
