@@ -4,7 +4,7 @@ Using these splits, we trained three distinct machine learning models on the tra
 
 ### Traings-/Testsplits
 #### Stratified 80/20
-<img width="150" height="70" alt="image" src="https://github.com/TP25-Phage-Infection-Classifiers/vivid-virions/blob/main/.media/80%3A20.png" />
+<img width="190" height="70" alt="image" src="https://github.com/TP25-Phage-Infection-Classifiers/vivid-virions/blob/main/.media/80_20.png" />
 
 To establish a baseline for model performance, we performed an initial stratified 80/20 split of the data using `train_test_split` from `sklearn.model_selection`. In this approach, 80% of the data is used for training and 20% for testing, while preserving the relative distribution of the target classes (“early”, “middle”, “late”) in both subsets.
   
