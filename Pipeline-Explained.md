@@ -48,12 +48,13 @@ It supports **automatic classification**, **feature extraction**, **multiple tra
 Run everything from **repo root** and choose your input (current build only supports the files in the pipeline_data_set folder):
 
 ```bash
-python -m src.phage_classification_pipeline \
-  --input data/pipeline_data_set \
-  --split-stratified \
-  --split-logo \
-  --train-all \
+python src.phage_classification_pipeline `
+  --input data/pipeline_data_set `
+  --split-stratified `
+  --split-logo `
+  --train-all `
   --report
+
 ```
 
 
