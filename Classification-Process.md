@@ -1,4 +1,6 @@
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/a7cf5ac9-1aa7-4d5f-8af3-32f97a2ab9c1" />
+<br>
+<sub>Source: flaticon.com</sub>
 
 In order to classify all genes into stage of infection of their respective occurence ("early", "middle", "late") and thus use them as training data for machine learning of this classification, several steps were necessary, namely the [handling of outliers](#handling-of-outliers), [normalization](#normalization), and the actual [classification](#classification-scheme) into the three classes.
 
