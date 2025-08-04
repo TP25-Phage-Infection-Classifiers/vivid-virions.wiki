@@ -1,13 +1,13 @@
 # Phage Classification Pipeline – Usage Guide
 
-## 📋 Overview
+## Overview
 
 This pipeline processes phage gene expression datasets from raw counts to model comparison reports.  
 It supports **automatic classification**, **feature extraction**, **multiple train/test splits**, and **MLP / RandomForest / XGBoost training** with an optional **Markdown report**.
 
 ---
 
-## ⚙️ Steps in the Pipeline
+## Steps in the Pipeline
 
 1. **Normalize**  
    Finds `*_full_raw_counts_tpm.tsv` files, normalizes them → `pipeline_results/datasets_normalized/`.
@@ -43,7 +43,7 @@ It supports **automatic classification**, **feature extraction**, **multiple tra
 
 ---
 
-## 🚀 Full Pipeline Command
+## Full Pipeline Command
 
 Run everything from **repo root** and choose your input (current build only supports the files in the pipeline_data_set folder):
 
