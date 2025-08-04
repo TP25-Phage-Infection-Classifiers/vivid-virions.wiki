@@ -336,7 +336,7 @@ In conclusion, the XGBoost model performed best on the stratified split. For the
 
 #### Model comparison
 
-All models were trained on both the 80/20 stratified split and the logo splits. All performed best on the 80/20 stratified split, and even adjusting the split ratio (e.g., 70/30) did not further improve the result: 
+All models were trained on both the 80/20 stratified split and the logo splits. All performed best on the 80/20 stratified split, and even adjusting the split ratio (e.g., 70/30) did not further improve the result. They rely most heavily on the relative positions of the genes in the genome. 
 
 <img src="https://github.com/TP25-Phage-Infection-Classifiers/vivid-virions/blob/main/.media/confusion_matrices_stratified.png" alt="XGBoost" width="800" />
 
