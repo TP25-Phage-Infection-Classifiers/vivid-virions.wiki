@@ -14,6 +14,9 @@ _Note_: Unlike the leave-one-group-out strategy, this approach takes the class l
 
 #### Leave-one-group-out
 <img width="124" height="106" alt="image" src="https://github.com/user-attachments/assets/240f2f32-8c16-46e6-ba6f-5e56219e241d" />
+<br>
+<sub>Source: Skript 'Grundlagen der Bioinformatik', S. Nahnsen</sub>
+
 
 To evaluate the generalization capability of the models and to avoid overfitting, the leave-one-group-out cross-validation strategy was employed as implemented in scikit-learn. In this approach, each dataset —corresponding to a specific phage— is used once as the test set (singleton), while the remaining datasets collectively form the training set. This ensures that, in each split, the model is validated on data from a phage that was not seen during training, providing a robust assessment of performance across different biological backgrounds.
 Note:
@@ -58,6 +61,8 @@ The following metrics were introduced to later on compare the performance of the
 #### Random Forest
 
 <img src="https://raw.githubusercontent.com/TP25-Phage-Infection-Classifiers/vivid-virions/main/.media/randomForest.png" alt="XGBoost" width="250" />
+<br>
+<sub>Source: BioRender.com</sub>
 
 Random Forest is a machine learning algorithm that builds multiple decision trees using random subsets of the data and features. Each tree makes its own prediction, and for classification tasks, the final output is determined by majority voting across all trees; for regression, it is the average of the trees’ predictions. This ensemble approach reduces errors and overfitting by combining diverse models, leading to more accurate and reliable results. Random Forest also provides measures of feature importance and works well with large, complex datasets
 
@@ -148,6 +153,8 @@ In conclusion, the Random Forest model performed best on the stratified split. F
 #### MLP
 
 <img src="https://raw.githubusercontent.com/TP25-Phage-Infection-Classifiers/vivid-virions/main/.media/mlp.png" alt="XGBoost" width="250" />
+<br>
+<sub>Source: BioRender.com</sub>
 
 MLP is a type of artificial neural network composed of multiple layers of interconnected neurons: an input layer, one or more hidden layers, and an output layer. Each neuron receives weighted inputs, applies a nonlinear activation function, and passes its output forward. The network learns by adjusting weights through backpropagation to minimize prediction errors. MLPs excel at modeling complex, nonlinear relationships and are widely used for classification and regression tasks by learning hierarchical feature representations.
 
@@ -238,6 +245,8 @@ In conclusion, the MLP model performed best on the stratified split. For the cla
 #### XGBoost
 
 <img src="https://raw.githubusercontent.com/TP25-Phage-Infection-Classifiers/vivid-virions/main/.media/xgboost.png" alt="XGBoost" width="250" />
+<br>
+<sub>Source: BioRender.com</sub>
 
 XGBoost (Extreme Gradient Boosting) is an efficient and scalable implementation of gradient boosted decision trees. It builds an ensemble of decision trees sequentially, where each new tree is trained to correct errors of the prior trees by optimizing a loss function through gradient descent. XGBoost incorporates regularization to prevent overfitting, handles missing data well, and supports parallel processing. It is highly effective in tabular data tasks and known for its accuracy, speed, and flexibility in classification and regression problems.
 
