@@ -346,5 +346,15 @@ MLP achieved the best performance across all metrics:
 <br>
 <img src="https://github.com/TP25-Phage-Infection-Classifiers/vivid-virions/blob/main/.media/radar_stratified.png" alt="XGBoost" width="350"/>
 
+→ MLP-Modelle sind bei der Klassifizierung von Phagen-Genen sehr effektiv und stützen sich vor allem auf die Lokalisierung im Genom, die solvent accessibility, verschiedene Nukleotid-3mers und die Sequenzlänge. Der stratified Split der Daten in Trainings- und Testsätze  ist für das maschinelle Lernen in diesem Fall am besten geeignet. 
+
+Die damit erreichte Automatisierung der Klassifizierung von Phagengenen in zeitliche Klassen (früh, mittel, spät) bietet folgende Vorteile:
+
+**Funktionale Einblicke:** Dynamik der Phageninfektion (Lebenszyklusübergänge), Genregulationsmuster, Phagen-Wirt-Interaktionen → synthetische Biologie, Host-Range-Engineering
+
+**Skalierbarkeit und Geschwindigkeit:** Automatisierte Annotationspipeline → Analyse großer Datensätze (unerlässlich, da die Anzahl sequenzierter Phagengenome rapide zunimmt)
+
+**Konsistenz und Reproduzierbarkeit:** Reduzierung menschlicher Verzerrungen und Abweichungen zwischen Annotatoren → reproduzierbare und standardisierte Genklassifizierung über Studien hinweg
+
 
 
